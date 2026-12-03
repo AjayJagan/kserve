@@ -355,7 +355,7 @@ kserve:
     tritonserver:
       disabled: false
       image: nvcr.io/nvidia/tritonserver
-      tag: 23.05-py3
+      tag: 26.11-py3
       imagePullSecrets: []
       securityContext:
         runAsUser: 1000 # https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/customization_guide/deploy.html#run-as-a-non-root-user
